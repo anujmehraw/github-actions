@@ -1,0 +1,22 @@
+# workflow {no indentatoin required for naming the workflow }
+#should have name   
+name : Hello
+on:
+#on tells when the workflow runs 
+  workflow_dispatch: 
+
+#jobs tells what the workflow should do
+# jobs 
+#should have inside the workflow 
+
+jobs:
+  #first job  (give indentation)
+  say-hello:
+  #create a ephermal container with ubuntu running  
+    runs-on: ubuntu-latest 
+    #that ephermal container have steps to execute hence name those steps and use run : run has the command
+    steps:
+      -name: say hello to everyone 
+        run: echo "hello guhs"
+
+#steps
